@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(c|h|cpp|hpp\\)$\")",
+      "Bash(find \"C:\\\\Users\\\\Student\\\\Downloads\\\\pic-mirf-main \\(1\\)\\\\pic-mirf-main\\\\pic_mirf.X\" -type f \\\\\\( -name \"*.h\" -o -name \"*.c\" \\\\\\))",
+      "Bash(find C:UsersStudentDownloadspic-mirf-mainpic-mirf-mainesp_mirfsrc -type f \\\\\\(-name *.h -o -name *.c \\\\\\))"
+    ]
+  }
+}

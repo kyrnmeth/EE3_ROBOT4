@@ -1,0 +1,15 @@
+# MPLAB / PIC build output
+pic_mirf.X/build/
+pic_mirf.X/dist/
+pic_mirf.X/*.elf
+pic_mirf.X/*.hex
+pic_mirf.X/*.map
+pic_mirf.X/nbproject/private/
+
+# PlatformIO build output
+mainESP/.pio/
+mainESP/.vscode/
+
+# General
+*.DS_Store
+Thumbs.db
